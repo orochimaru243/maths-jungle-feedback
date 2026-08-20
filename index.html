@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths-Jungle — Donne ton avis</title>
+<meta name="description" content="Donne ton avis sur la démo de Maths-Jungle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="leaf leaf-a"></div><div class="leaf leaf-b"></div>
+<header class="hero">
+  <div class="hero-bg"></div><div class="hero-shade"></div>
+  <div class="hero-inner">
+    <div class="wood-logo">
+      <span>MATHS-JUNGLE</span>
+      <small>LA DÉMO</small>
+    </div>
+    <p class="kicker">🌿 MISSION TERMINÉE ! 🌿</p>
+    <h1>Alors, qu'as-tu pensé<br>de ton aventure ?</h1>
+    <p class="lead">Tu viens d'explorer la jungle. Maintenant, c'est à toi de nous aider à rendre le jeu encore meilleur !</p>
+    <a class="cta" href="#avis"><span>⭐</span> DONNER MON AVIS</a>
+    <div class="scroll">↓ Fais défiler pour continuer ↓</div>
+  </div>
+</header>
+
+<main>
+<section class="intro">
+  <div class="section-inner two-col">
+    <div>
+      <div class="tag">🌴 JOURNAL D'EXPLORATEUR</div>
+      <h2>Ton retour est notre prochaine aventure.</h2>
+      <p>Quelques questions seulement. Dis-nous ce qui t'a amusé, ce qui t'a frustré et ce que tu aimerais voir dans la prochaine version.</p>
+    </div>
+    <div class="wood-card">
+      <div class="card-pin"></div>
+      <strong>OBJECTIF</strong>
+      <span>Aider l'équipe à améliorer<br>Maths-Jungle avant sa sortie.</span>
+    </div>
+  </div>
+</section>
+
+<section class="screens">
+  <div class="section-inner">
+    <div class="tag">📖 TON CARNET DE VOYAGE</div>
+    <h2>Un petit aperçu de ton aventure</h2>
+    <div class="shots">
+      <figure><img src="menu.png" alt="Menu de Maths-Jungle"><figcaption>🌳 Le camp de départ</figcaption></figure>
+      <figure><img src="gameplay.png" alt="Gameplay de Maths-Jungle"><figcaption>🧭 L'exploration de la jungle</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avis" class="feedback">
+<div class="section-inner narrow">
+  <div class="paper">
+    <div class="paper-title">
+      <div class="tag">📝 RAPPORT D'EXPLORATION</div>
+      <h2>À toi la parole !</h2>
+      <p>Pas besoin de créer un compte. Ton avis reste simple et rapide.</p>
+    </div>
+    <form id="feedbackForm">
+      <div class="field">
+        <label>Comment notes-tu ton aventure ? <em>*</em></label>
+        <div class="stars">
+          <input id="s5" type="radio" name="rating" value="5" required><label for="s5">★</label>
+          <input id="s4" type="radio" name="rating" value="4"><label for="s4">★</label>
+          <input id="s3" type="radio" name="rating" value="3"><label for="s3">★</label>
+          <input id="s2" type="radio" name="rating" value="2"><label for="s2">★</label>
+          <input id="s1" type="radio" name="rating" value="1"><label for="s1">★</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="fun">🎮 Le gameplay était...</label>
+        <div class="select-wrap"><select id="fun" name="gameplay"><option value="">Choisis une réponse</option><option>🔥 Très amusant</option><option>😊 Amusant</option><option>🙂 Correct</option><option>🤔 À améliorer</option><option>😕 Pas amusant</option></select></div>
+      </div>
+
+      <div class="field">
+        <label for="look">🎨 Et l'univers de la jungle ?</label>
+        <div class="select-wrap"><select id="look" name="graphics"><option value="">Choisis une réponse</option><option>🌟 J'adore</option><option>👍 Très réussi</option><option>🙂 Sympa</option><option>🛠️ À améliorer</option></select></div>
+      </div>
+
+      <div class="field">
+        <label for="music">🎵 Musique et effets sonores</label>
+        <div class="select-wrap"><select id="music" name="music"><option value="">Choisis une réponse</option><option>🎶 Excellent</option><option>👍 Très bons</option><option>🙂 Corrects</option><option>🛠️ À améliorer</option></select></div>
+      </div>
+
+      <div class="field">
+        <label for="liked">❤️ Qu'as-tu préféré ?</label>
+        <textarea id="liked" name="liked" placeholder="Un niveau, une mécanique, un personnage, les graphismes..."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="improve">🌱 Que devrions-nous améliorer ?</label>
+        <textarea id="improve" name="improve" placeholder="Une idée, une difficulté, une interface, un niveau..."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="bugs">🐛 As-tu rencontré un bug ?</label>
+        <textarea id="bugs" name="bugs" placeholder="Décris-nous ce qui s'est passé. Même un petit détail peut aider !"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="platform">📱 Où as-tu joué ?</label>
+        <div class="select-wrap"><select id="platform" name="platform"><option value="">Choisis ta plateforme</option><option>Android</option><option>PC / Windows</option><option>Autre</option></select></div>
+      </div>
+
+      <div class="field">
+        <label for="comment">💬 Un dernier message pour l'équipe ?</label>
+        <textarea id="comment" name="comment" placeholder="Dis-nous tout !"></textarea>
+      </div>
+
+      <button class="submit" type="submit">🚀 ENVOYER MON RAPPORT</button>
+      <p id="status" class="status"></p>
+    </form>
+  </div>
+</div>
+</section>
+
+<section class="thanks">
+  <div class="section-inner">
+    <div class="wood-sign">
+      <span>MERCI, EXPLORATEUR !</span>
+      <small>Ton avis nous aide à construire la suite de l'aventure 🌿</small>
+    </div>
+  </div>
+</section>
+</main>
+<footer><strong>MATHS-JUNGLE</strong><span>Une aventure par TON STUDIO</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
